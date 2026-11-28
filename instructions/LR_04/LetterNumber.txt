@@ -1,0 +1,4 @@
+Лабораторна робота №4. LetterNumber
+Відкрити папку LetterNumber у NetBeans (File → Open Project), натиснути F6.
+Головний клас: LetterNumber.java
+

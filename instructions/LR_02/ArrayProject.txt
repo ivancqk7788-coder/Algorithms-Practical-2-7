@@ -1,0 +1,4 @@
+Лабораторна робота №2. ArrayProject
+Відкрити папку ArrayProject у NetBeans (File → Open Project), натиснути F6.
+Головний клас: Array.java
+

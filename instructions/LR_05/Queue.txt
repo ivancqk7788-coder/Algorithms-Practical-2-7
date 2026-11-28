@@ -1,0 +1,4 @@
+Лабораторна робота №5. Queue
+Відкрити папку Queue у NetBeans (File → Open Project), натиснути F6.
+Головний клас: QueueApp.java
+

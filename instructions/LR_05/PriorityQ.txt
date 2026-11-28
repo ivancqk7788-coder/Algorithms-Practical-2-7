@@ -1,0 +1,4 @@
+Лабораторна робота №5. PriorityQ
+Відкрити папку PriorityQ у NetBeans (File → Open Project), натиснути F6.
+Головний клас: PriorityQApp.java
+

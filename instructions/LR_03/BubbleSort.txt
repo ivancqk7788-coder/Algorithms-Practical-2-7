@@ -1,0 +1,4 @@
+Лабораторна робота №3. BubbleSort
+Відкрити папку BubbleSort у NetBeans (File → Open Project), натиснути F6.
+Головний клас: BubbleSortApp.java
+

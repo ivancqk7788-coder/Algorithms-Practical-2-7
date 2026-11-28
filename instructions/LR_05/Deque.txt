@@ -1,0 +1,4 @@
+Лабораторна робота №5. Deque
+Відкрити папку Deque у NetBeans (File → Open Project), натиснути F6.
+Головний клас: DequeApp.java
+

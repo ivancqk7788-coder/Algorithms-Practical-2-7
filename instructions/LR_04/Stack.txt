@@ -1,0 +1,4 @@
+Лабораторна робота №4. Stack
+Відкрити папку Stack у NetBeans (File → Open Project), натиснути F6.
+Головний клас: StackApp.java
+

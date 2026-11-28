@@ -1,0 +1,4 @@
+Лабораторна робота №4. EvenOdd
+Відкрити папку EvenOdd у NetBeans (File → Open Project), натиснути F6.
+Головний клас: EvenOdd.java
+

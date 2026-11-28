@@ -1,0 +1,4 @@
+Лабораторна робота №2. LowArray
+Відкрити папку LowArray у NetBeans (File → Open Project), натиснути F6.
+Головний клас: LowArrayApp.java
+

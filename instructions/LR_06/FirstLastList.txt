@@ -1,0 +1,4 @@
+Лабораторна робота №6. FirstLastList
+Відкрити папку FirstLastList у NetBeans (File → Open Project), натиснути F6.
+Головний клас: FirstLastApp.java
+

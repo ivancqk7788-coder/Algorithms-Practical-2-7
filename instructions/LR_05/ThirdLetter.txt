@@ -1,0 +1,4 @@
+Лабораторна робота №5. ThirdLetter
+Відкрити папку ThirdLetter у NetBeans (File → Open Project), натиснути F6.
+Головний клас: ThirdLetter.java
+

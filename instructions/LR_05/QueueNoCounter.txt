@@ -1,0 +1,4 @@
+Лабораторна робота №5. QueueNoCounter
+Відкрити папку QueueNoCounter у NetBeans (File → Open Project), натиснути F6.
+Головний клас: QueueApp.java
+Без лічильника insert/remove залишаються O(1). Використовується одна резервна комірка.

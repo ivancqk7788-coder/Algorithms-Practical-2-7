@@ -1,0 +1,4 @@
+Лабораторна робота №4. VowelConsonant
+Відкрити папку VowelConsonant у NetBeans (File → Open Project), натиснути F6.
+Головний клас: VowelConsonant.java
+

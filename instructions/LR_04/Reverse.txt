@@ -1,0 +1,4 @@
+Лабораторна робота №4. Reverse
+Відкрити папку Reverse у NetBeans (File → Open Project), натиснути F6.
+Головний клас: ReverseApp.java
+
